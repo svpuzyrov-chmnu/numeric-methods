@@ -112,12 +112,7 @@ namespace plot2d {
     void Plotter::show_and_wait(const Plot &plot) const {
         show(plot);
         std::cout << "Press Enter to continue..." << std::endl;
-        std::cin.ignore(
-            std::numeric_limits<std::streamsize>::max(),
-            '\n'
-        );
-
-        std::cin.get();
+        // std::cin.get();
     }
 
     void Plotter::save(

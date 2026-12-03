@@ -20,7 +20,7 @@ if (EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/tests")
 
         target_link_libraries(${TEST_EXE_NAME} PRIVATE
                 ${PROJECT_NAME}
-                matrix-simple
+                quadrature
                 Catch2::Catch2WithMain
         )
         catch_discover_tests(${TEST_EXE_NAME})
